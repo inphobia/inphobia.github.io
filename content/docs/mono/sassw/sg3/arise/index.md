@@ -90,11 +90,11 @@ find . -iname '-exe'
 
 ```
 ## check
-sg_inq version should be reported as 2.70, last official windows release reports 2.48:
+sg_inq version should be reported as 2.71, last official windows release reports 2.48:
 
 ```
 sg_inq.exe -V
-Version string: 2.70 20260921
+Version string: 2.71 20261101
 
 sg_inq.exe -V
 Version string: 2.48 20230606

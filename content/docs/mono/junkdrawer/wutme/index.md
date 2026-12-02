@@ -15,7 +15,7 @@ noteworthy changes happen. if none happen i'll update it every 3 months or so.
 the history of this page (and the rest of the site) is kept on github, last change date is on the bottom of the page.
 
 ## battlestation
- - windows 11 pro 26h2 26300.9818
+ - windows 11 pro 26h2 26300.10075
  - amd ryzen 7 9800x3d
  - scythe mugen 6 black edition
  - {{< elink "x670e" "asrock x670e pg lightning motherboard" >}}, uefi 4.60
@@ -52,7 +52,7 @@ Driver Version = 2.61.91.00
 
 {{< elink "storcli" "storcli" >}}
 
-`CLI Version = 007.3811.0000 July 22, 2026`
+`CLI Version = 007.3909.0000 Oct 15, 2026`
 
 
 ### external to internal sas converter
